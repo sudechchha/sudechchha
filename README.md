@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="assets/banner_github.png"
+       alt="Sudechchha Basu - Test Automation and AI Engineering"
+       width="100%">
+</p>
+
 # 👋 Hi, I'm Sudechchha Basu
 
 ### Test Automation Manager | Quality Engineering | AI-Driven Test Automation
